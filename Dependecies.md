@@ -18,3 +18,4 @@
 
 ## 3rd Part libraries:
 * JUnit            `4.12`
+* AndroidAnalyzer  `1.1.1`
