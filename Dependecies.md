@@ -15,6 +15,8 @@
 * ConstraintLayout `1.1.3`
 * JUnit            `1.1.1`
 * espresso-core    `3.2.0`
+* NavigationFragment    `2.1.0`
+* NavigationUI    `2.1.0`
 
 ## 3rd Part libraries:
 * JUnit            `4.12`
