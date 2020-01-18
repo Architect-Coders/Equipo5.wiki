@@ -18,6 +18,10 @@
 * NavigationFragment    `2.1.0`
 * NavigationUI    `2.1.0`
 
+## Android
+* Play Services Location    `17.0.0`
+
 ## 3rd Part libraries:
 * JUnit            `4.12`
 * AndroidAnalyzer  `1.1.1`
+* Dexter           `5.0.0`
