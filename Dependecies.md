@@ -18,7 +18,7 @@
 * NavigationFragment    `2.1.0`
 * NavigationUI    `2.1.0`
 
-## Android
+## Play Services
 * Play Services Location    `17.0.0`
 
 ## 3rd Part libraries:
